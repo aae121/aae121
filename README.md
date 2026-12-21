@@ -7,10 +7,19 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/aae121/aae121/blob/main/Ahmed_Elkhodary_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-D93025?style=flat-square&logo=adobeacrobatreader&logoColor=white" /></a>
-  <a href="https://aae121.github.io"><img src="https://img.shields.io/badge/Portfolio-aae121.github.io-2F81F7?style=flat-square&logo=githubpages&logoColor=white" /></a>
-  <a href="[https://www.linkedin.com/in/ahmedaelkhodary/](https://www.linkedin.com/in/ahmed-ayman-elkhodary-b691ab289/)"><img src="https://img.shields.io/badge/LinkedIn-ahmedaelkhodary-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:aae121@aucegypt.edu"><img src="https://img.shields.io/badge/Email-aae121%40aucegypt.edu-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <img src="https://api.iconify.design/mdi/email.svg?color=%23EA4335" width="16" height="16" />&nbsp;<a href="mailto:aae121@aucegypt.edu">aae121@aucegypt.edu</a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <img src="https://api.iconify.design/mdi/phone.svg?color=%2334A853" width="16" height="16" />&nbsp;+20 110 2072 750
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <img src="https://api.iconify.design/mdi/github.svg?color=%238B949E" width="16" height="16" />&nbsp;<a href="https://github.com/aae121">GitHub</a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <img src="https://api.iconify.design/mdi/linkedin.svg?color=%230A66C2" width="16" height="16" />&nbsp;<a href="https://www.linkedin.com/in/ahmed-ayman-elkhodary-b691ab289/">LinkedIn</a>
+</p>
+
+<p align="center">
+  <img src="https://api.iconify.design/mdi/file-document.svg?color=%23D93025" width="16" height="16" />&nbsp;<a href="https://github.com/aae121/aae121/blob/main/Ahmed_Elkhodary_Resume.pdf">Resume</a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <img src="https://api.iconify.design/mdi/web.svg?color=%232F81F7" width="16" height="16" />&nbsp;<a href="https://aae121.github.io">Portfolio</a>
 </p>
 
 ---
