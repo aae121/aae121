@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="190" viewBox="0 0 1280 190" role="img" aria-label="Impact: 2.3x exploit success, under 5 minutes from multi-hour job, 156K cells, 90% less processing time">
+<style>
+  .card { opacity: 0; animation: up .8s ease-out forwards; }
+  @keyframes up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  .bar { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow 1.2s ease-out forwards; }
+  @keyframes grow { to { transform: scaleX(1); } }
+</style>
+
+<g class="card" style="animation-delay:0.00s">
+  <rect x="1.0" y="1" width="303.0" height="188" rx="14" fill="#0B0F17" stroke="#30363D"/>
+  <rect x="24.0" y="30" width="34" height="4" rx="2" fill="#A371F7"/>
+  <text x="24.0" y="98" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" fill="#A371F7">2.3×</text>
+  <text x="24.0" y="132" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#E6EDF3">exploit success</text>
+  <text x="24.0" y="158" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8B949E">VulnLoop feedback loop</text>
+  <rect class="bar" x="24.0" y="176" width="257.0" height="2" rx="1" fill="#A371F7" opacity=".5" style="animation-delay:0.40s"/>
+</g>
+<g class="card" style="animation-delay:0.15s">
+  <rect x="326.0" y="1" width="303.0" height="188" rx="14" fill="#0B0F17" stroke="#30363D"/>
+  <rect x="349.0" y="30" width="34" height="4" rx="2" fill="#2F81F7"/>
+  <text x="349.0" y="98" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" fill="#2F81F7">&lt;5 min</text>
+  <text x="349.0" y="132" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#E6EDF3">from a multi-hour job</text>
+  <text x="349.0" y="158" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8B949E">Siemens EDA QA tool</text>
+  <rect class="bar" x="349.0" y="176" width="257.0" height="2" rx="1" fill="#2F81F7" opacity=".5" style="animation-delay:0.55s"/>
+</g>
+<g class="card" style="animation-delay:0.30s">
+  <rect x="651.0" y="1" width="303.0" height="188" rx="14" fill="#0B0F17" stroke="#30363D"/>
+  <rect x="674.0" y="30" width="34" height="4" rx="2" fill="#39D0D8"/>
+  <text x="674.0" y="98" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" fill="#39D0D8">156K</text>
+  <text x="674.0" y="132" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#E6EDF3">cells drawn in-browser</text>
+  <text x="674.0" y="158" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8B949E">Reticle chip viewer</text>
+  <rect class="bar" x="674.0" y="176" width="257.0" height="2" rx="1" fill="#39D0D8" opacity=".5" style="animation-delay:0.70s"/>
+</g>
+<g class="card" style="animation-delay:0.45s">
+  <rect x="976.0" y="1" width="303.0" height="188" rx="14" fill="#0B0F17" stroke="#30363D"/>
+  <rect x="999.0" y="30" width="34" height="4" rx="2" fill="#F0B72F"/>
+  <text x="999.0" y="98" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" fill="#F0B72F">90%</text>
+  <text x="999.0" y="132" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#E6EDF3">less processing time</text>
+  <text x="999.0" y="158" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8B949E">Orange workflow platform</text>
+  <rect class="bar" x="999.0" y="176" width="257.0" height="2" rx="1" fill="#F0B72F" opacity=".5" style="animation-delay:0.85s"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="120" viewBox="0 0 1280 120" role="img" aria-label="Thanks for visiting">
+<style>
+  .c { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+</style>
+<rect width="1280" height="120" rx="16" fill="#0B0F17"/>
+<text x="40" y="52" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#8B949E">$ ./ahmed --status</text>
+<text x="40" y="84" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#3FB950">✓ open to AI engineering · EDA software · forward-deployed roles<tspan class="c" fill="#39D0D8"> ▍</tspan></text>
+</svg>
