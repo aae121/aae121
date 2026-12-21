@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/aae121/aae121/blob/main/Ahmed_Elkhodary_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-D93025?style=flat-square&logo=adobeacrobatreader&logoColor=white" /></a>
   <a href="https://aae121.github.io"><img src="https://img.shields.io/badge/Portfolio-aae121.github.io-2F81F7?style=flat-square&logo=githubpages&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/ahmedaelkhodary/"><img src="https://img.shields.io/badge/LinkedIn-ahmedaelkhodary-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="[https://www.linkedin.com/in/ahmedaelkhodary/](https://www.linkedin.com/in/ahmed-ayman-elkhodary-b691ab289/)"><img src="https://img.shields.io/badge/LinkedIn-ahmedaelkhodary-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:aae121@aucegypt.edu"><img src="https://img.shields.io/badge/Email-aae121%40aucegypt.edu-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
 
